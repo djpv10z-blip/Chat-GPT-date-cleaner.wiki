@@ -1,331 +1,667 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>🔒 Privacy Policy</span></h1><h2><span>ChatGPT Date Cleaner — Version 1.2.0 Beta</span></h2><p><strong><span>Last updated:</span></strong><span> October 23, 2026</span></p><p><span>Your privacy matters.</span></p><p><span>This Privacy Policy explains how </span><strong><span>ChatGPT Date Cleaner</span></strong><span>, an independent Google Chrome extension, accesses, processes, stores, and protects information when you use its features.</span></p><p><span>ChatGPT Date Cleaner is an unofficial, third-party project and is not affiliated with, sponsored by, or endorsed by OpenAI.</span></p><div><hr></div><h2><span>1. Overview</span></h2><p><span>ChatGPT Date Cleaner is designed to help users review and manage their ChatGPT conversation history according to a user-defined retention date.</span></p><p><span>The extension operates locally within Google Chrome and communicates directly with ChatGPT using the user's existing authenticated browser session.</span></p><p><strong><span>The current version does not include a developer-operated backend server, analytics platform, or advertising network.</span></strong></p><h2><span>2. Information Processed by the Extension</span></h2><p><span>To perform its functions, ChatGPT Date Cleaner may process the following information:</span></p>
-Data | Purpose
--- | --
-Conversation titles | Display and identify conversations
-Conversation identifiers | Identify conversations for operations
-Creation timestamps | Determine eligibility by date
-Last modification timestamps | Protect recently updated conversations
-Archived status | Support archived conversation filtering
-Project identifiers | Identify conversations associated with Projects
-Selected retention date | Apply the user's date filter
-Conversation selections | Determine which conversations to process
-Interface language | Display the application in the chosen language
 
-<p><span>Conversation titles and identifiers may contain or reveal personal information.</span></p><p><span>This information is processed within the active browser session.</span></p><h3><span>Conversation Content</span></h3><p><span>The extension does not intentionally collect or export complete conversation messages.</span></p><p><span>However, immediately before attempting to remove a selected conversation, it retrieves that conversation's detailed record from ChatGPT to verify its timestamps.</span></p><p><strong><span>This detailed response may also contain message content.</span></strong><span> Such content is not intentionally retained in persistent extension storage or included in the generated CSV.</span></p><h2><span>3. Authentication and Account Access</span></h2><p><span>ChatGPT Date Cleaner uses the user's existing authenticated ChatGPT browser session.</span></p><p><span>The extension may obtain a temporary authentication access token through ChatGPT's session interface to communicate with ChatGPT's internal endpoints.</span></p><p><span>This token is held in memory while the browser page remains active.</span></p><p><span>The extension does not intentionally save passwords, authentication tokens, or session cookies in Chrome's persistent extension storage.</span></p><p><span>Authentication information is used solely to communicate with ChatGPT.</span></p><p><strong><span>Never share your account credentials, session tokens, or cookies with the project maintainer or other users.</span></strong></p><h2><span>4. Locally Stored Information</span></h2><p><span>Version 1.2.0 uses </span><code><span>chrome.storage.local</span></code><span> to save the user's preferred interface language.</span></p><p><span>The stored language preference allows the application to display the previously selected language on subsequent launches.</span></p><p><span>The extension does not intentionally store conversation titles, conversation histories, selected conversation lists, or authentication tokens in persistent extension storage.</span></p><p><span>The selected date, candidate list, and operation state are maintained in memory during the active page session.</span></p><p><span>Removing the extension clears its Chrome extension storage according to Chrome's storage behavior.</span></p><h2><span>5. Communication with External Services</span></h2><p><span>ChatGPT Date Cleaner communicates with ChatGPT's service at:</span></p><p><code><span>https://chatgpt.com</span></code></p><p><span>These communications are required to:</span></p><ul><li><p><span>Obtain current session authentication information.</span></p></li><li><p><span>Retrieve available conversation metadata.</span></p></li><li><p><span>Retrieve individual conversation details for verification.</span></p></li><li><p><span>Submit user-confirmed conversation visibility changes.</span></p></li></ul><h3><span>No Developer-Operated Data Collection Server</span></h3><p><span>Version 1.2.0 does not include any feature that sends conversation data to a server operated by the extension developer.</span></p><p><span>It also does not contain:</span></p><ul><li><p><span>Third-party analytics services.</span></p></li><li><p><span>Advertising networks.</span></p></li><li><p><span>Tracking pixels.</span></p></li><li><p><span>External telemetry services.</span></p></li><li><p><span>Third-party data collection endpoints.</span></p></li></ul><p><strong><span>Important:</span></strong><span> ChatGPT itself may process and retain information according to OpenAI's own privacy policies.</span></p><p><span>This Privacy Policy describes the extension's behavior, not OpenAI's data processing practices.</span></p><h2><span>6. CSV Exports</span></h2><p><span>Users may generate and download a CSV file containing information about conversations identified during a scan.</span></p><p><span>The CSV may include:</span></p><ul><li><p><span>Whether a conversation is selected.</span></p></li><li><p><span>Conversation title.</span></p></li><li><p><span>Creation date.</span></p></li><li><p><span>Last modification date.</span></p></li><li><p><span>Conversation URL.</span></p></li><li><p><span>Selected retention date.</span></p></li></ul><p><span>CSV generation occurs locally in the browser.</span></p><p><span>The extension does not intentionally upload generated CSV files to an external service.</span></p><h3><span>User Responsibility</span></h3><p><span>Exported CSV files may contain sensitive information, particularly in conversation titles.</span></p><p><span>Users should store these files securely and avoid sharing them publicly.</span></p><p><strong><span>CSV exports are not complete backups of conversation contents.</span></strong></p><h2><span>7. Conversation Removal Operations</span></h2><p><span>When a user confirms a removal operation, the extension sends a request to ChatGPT's internal service.</span></p><p><span>Version 1.2.0 currently uses a conversation visibility-change request.</span></p><p><span>The exact server-side effect of this undocumented operation has not been independently verified.</span></p><p><span>Consequently, the extension cannot guarantee permanent deletion of conversation data from OpenAI's systems.</span></p><p><span>For official account data management, deletion requests, or privacy rights, users should consult OpenAI's available privacy tools.</span></p><p><span>The extension does not control OpenAI's storage policies, backups, retention periods, or account deletion procedures.</span></p><h2><span>8. Data Retention</span></h2><h3><span>Information Stored by the Extension</span></h3><p><span>The preferred interface language remains in Chrome's local extension storage until it is changed or the extension's storage is cleared.</span></p><p><span>Temporary conversation information and authentication data are maintained in memory during the active page session and are not intentionally persisted by the extension.</span></p><h3><span>Exported Files</span></h3><p><span>CSV files downloaded by the user remain on the user's device until the user deletes them.</span></p><p><span>The developer does not control the retention of downloaded files.</span></p><h3><span>Information Held by OpenAI</span></h3><p><span>Conversation data processed by ChatGPT is subject to OpenAI's own data retention and privacy policies.</span></p><p><span>The developer of ChatGPT Date Cleaner cannot independently erase information retained by OpenAI.</span></p><h2><span>9. Data Sharing</span></h2><p><span>Version 1.2.0 does not intentionally sell, rent, or disclose user conversation data to advertisers, data brokers, or analytics providers.</span></p><p><span>No developer-operated account registration system is required.</span></p><p><span>However, information continues to be exchanged with ChatGPT as part of normal extension functionality.</span></p><p><span>Users should review OpenAI's Privacy Policy to understand how OpenAI processes information.</span></p><h2><span>10. Permissions Requested</span></h2><p><span>The Chrome extension requests the following permission:</span></p><p><strong><span>Storage</span></strong></p><p><span>Used to save the selected interface language locally.</span></p><h3><span>Website Access</span></h3><p><span>The extension runs on:</span></p><p><code><span>https://chatgpt.com/*</span></code></p><p><span>This access allows the application to provide its interface and interact with ChatGPT conversation management functions.</span></p><p><span>The supplied v1.2.0 manifest does not request access to unrelated websites.</span></p><h2><span>11. Security Measures and Limitations</span></h2><p><span>The extension includes several safeguards intended to reduce the risk of unintended operations:</span></p><ul><li><p><span>Explicit user confirmation before removal.</span></p></li><li><p><span>Mandatory acknowledgment of the deletion warning.</span></p></li><li><p><span>Date-based conversation filtering.</span></p></li><li><p><span>Conversation metadata verification before removal requests.</span></p></li><li><p><span>Exclusion of conversations with unverifiable timestamps.</span></p></li><li><p><span>Optional protection of recognized Project conversations.</span></p></li><li><p><span>Ability to stop processing between operations.</span></p></li></ul><p><span>These safeguards cannot guarantee that every unintended operation will be prevented.</span></p><p><span>The extension depends on undocumented ChatGPT interfaces that may change without notice.</span></p><p><span>No software can guarantee absolute security.</span></p><h2><span>12. User Choices and Controls</span></h2><p><span>Users may:</span></p><ul><li><p><span>Choose or change the interface language.</span></p></li><li><p><span>Select a retention date.</span></p></li><li><p><span>Enable or disable archived conversation inclusion.</span></p></li><li><p><span>Choose whether to include recognized Project conversations.</span></p></li><li><p><span>Review and adjust conversation selections.</span></p></li><li><p><span>Generate CSV exports.</span></p></li><li><p><span>Cancel confirmation dialogs.</span></p></li><li><p><span>Stop active processing.</span></p></li><li><p><span>Disable or uninstall the extension.</span></p></li></ul><p><span>Uninstalling the extension does not restore conversations previously removed from ChatGPT's visible history.</span></p><h2><span>13. Children and Minors</span></h2><p><span>ChatGPT Date Cleaner is intended for users who are permitted to use ChatGPT under the applicable service terms and local laws.</span></p><p><span>The extension does not include dedicated age-verification or parental-control functionality.</span></p><p><span>Parents, guardians, and administrators should consider the potential risks before allowing access to conversation-removal functionality.</span></p><h2><span>14. Third-Party Services</span></h2><p><span>The extension is designed to operate with ChatGPT, a service provided by OpenAI.</span></p><p><span>OpenAI's data processing is governed by its applicable privacy documentation.</span></p><p><span>For additional information, visit:</span></p><ul><li><p><a href="https://openai.com/policies/privacy-policy/"><span>OpenAI Privacy Policy</span></a></p></li><li><p><a href="https://openai.com/policies/eu-privacy-policy/"><span>OpenAI European Privacy Policy</span></a></p></li><li><p><a href="https://privacy.openai.com/"><span>OpenAI Privacy Portal</span></a></p></li><li><p><a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"><span>ChatGPT Data Controls</span></a></p></li></ul><p><span>The extension developer does not control the content or operation of these external services.</span></p><h2><span>15. Privacy Rights and Requests</span></h2><p><span>Depending on applicable privacy legislation, individuals may have rights relating to their personal data.</span></p><p><span>Requests concerning personal data held by OpenAI should be directed to OpenAI through its official privacy channels.</span></p><p><span>Questions about how this extension operates may be directed to the project maintainer through the GitHub repository.</span></p><p><strong><span>Do not include passwords, authentication tokens, conversation contents, or other sensitive information in public GitHub Issues.</span></strong></p><p><span>The project maintainer should provide a suitable private contact method for sensitive privacy or security requests.</span></p><h2><span>16. Changes to This Privacy Policy</span></h2><p><span>This Privacy Policy may be revised as the extension develops.</span></p><p><span>Changes may reflect:</span></p><ul><li><p><span>New features.</span></p></li><li><p><span>Changes in browser permissions.</span></p></li><li><p><span>Changes in data processing.</span></p></li><li><p><span>Security improvements.</span></p></li><li><p><span>Updates to applicable legal requirements.</span></p></li></ul><p><span>Material changes should be documented in the project's GitHub repository and release history.</span></p><p><span>Users are encouraged to review the applicable policy when installing a new release.</span></p><h2><span>17. Contact and Project Information</span></h2><p><strong><span>Project:</span></strong><span> ChatGPT Date Cleaner</span></p><p><strong><span>Version:</span></strong><span> 1.2.0 Beta</span></p><p><strong><span>Platform:</span></strong><span> Google Chrome</span></p><p><strong><span>Project website:</span></strong><span> Official GitHub repository</span></p><p><strong><span>Maintainer:</span></strong><span> Repository owner</span></p><p><strong><span>Privacy contact:</span></strong><span> To be provided by the project maintainer before public release.</span></p><p><span>General technical questions, feature requests, and bug reports may be submitted through GitHub Issues.</span></p><p><span>Sensitive reports should be made through a private contact channel once one is provided.</span></p><h2><span>18. Legal Notice</span></h2><p><span>This document describes the technical data-handling behavior observed in ChatGPT Date Cleaner v1.2.0.</span></p><p><span>It is not a certification of compliance with the GDPR or any other privacy legislation.</span></p><p><span>Additional disclosures, contact details, or legal obligations may apply depending on the developer's role, location, distribution model, and data processing activities.</span></p><p><span>The Privacy Policy should be reviewed whenever the extension's code or data-handling practices change.</span></p><div><hr></div><h3><span>Privacy by Design</span></h3><p><strong><span>No developer-operated data collection server. No advertising trackers. User-controlled operations.</span></strong></p><p><span>ChatGPT Date Cleaner is an independent, unofficial project.</span></p><p><a href="https://chatgpt.com/c/Safety-and-Disclaimer"><span>← Safety &amp; Disclaimer</span></a><span> | </span><a href="https://chatgpt.com/c/Home"><span>Home</span></a><span> | </span><a href="https://chatgpt.com/c/FAQ-and-Troubleshooting"><span>FAQ &amp; Troubleshooting →</span></a></p></body></html><!--EndFragment-->
-</body>
-</html># 🔒 Privacy Policy
+# 🔒 Privacy Policy
 
-## ChatGPT Date Cleaner — Version 1.2.0 Beta
+## ChatGPT Date Cleaner — Version 1.2.1 Beta
 
-**Last updated:** October 23, 2026
+**Privacy, Data Processing and Security Information**
 
-Your privacy matters.
+**Last Updated:** October 23, 2026
 
-This Privacy Policy explains how **ChatGPT Date Cleaner**, an independent Google Chrome extension, accesses, processes, stores, and protects information when you use its features.
+**Current Version:** 1.2.1 Beta
 
-ChatGPT Date Cleaner is an unofficial, third-party project and is not affiliated with, sponsored by, or endorsed by OpenAI.
+**Platform:** Google Chrome — Manifest V3
+
+**License:** MIT
+
+> 🔒 **Privacy First**
+>
+> ChatGPT Date Cleaner is designed to operate within the user's existing ChatGPT browser session.
+>
+> Version 1.2.1 does not include a developer-operated data collection server, advertising network, or analytics service.
+>
+> The extension processes conversation information to provide its functions but does not intentionally transmit that information to the project developer.
 
 ---
 
-## 1. Overview
+# 1. Introduction
 
-ChatGPT Date Cleaner is designed to help users review and manage their ChatGPT conversation history according to a user-defined retention date.
+Welcome to the Privacy Policy of **ChatGPT Date Cleaner**.
 
-The extension operates locally within Google Chrome and communicates directly with ChatGPT using the user's existing authenticated browser session.
+ChatGPT Date Cleaner is a free and open-source Google Chrome extension designed to help users review, organize, and selectively remove older ChatGPT conversations using a customizable retention date.
 
-**The current version does not include a developer-operated backend server, analytics platform, or advertising network.**
+This document explains:
 
-## 2. Information Processed by the Extension
+- What information the extension accesses.
+- How conversation metadata is processed.
+- Which information is stored locally.
+- How authentication is handled.
+- How CSV exports are generated.
+- Which external services are contacted.
+- What users can control.
+- Which security limitations remain.
+- How privacy-related concerns may be reported.
 
-To perform its functions, ChatGPT Date Cleaner may process the following information:
+### Independent Project
 
-| Data | Purpose |
+ChatGPT Date Cleaner is an independent third-party project.
+
+It is not developed, maintained, sponsored, approved, or endorsed by OpenAI.
+
+The project operates with ChatGPT but is not an official OpenAI integration.
+
+---
+
+# 2. Privacy Overview
+
+The extension is designed around local browser processing.
+
+Its principal privacy characteristics include:
+
+- No developer-operated backend server.
+- No developer-operated user account system.
+- No third-party analytics integration.
+- No advertising or tracking SDK.
+- No intentional transmission of conversation data to the project maintainer.
+- Local storage of the selected interface language.
+- Local generation of CSV exports.
+- Temporary processing of conversation information within the active browser session.
+- Communication with ChatGPT for the requested functionality.
+
+### Important Distinction
+
+The extension itself does not operate a separate cloud-based conversation database.
+
+However, it communicates with ChatGPT, which is operated by OpenAI.
+
+Information processed by ChatGPT remains subject to OpenAI's applicable privacy and data-retention policies.
+
+---
+
+# 3. Information Accessed by the Extension
+
+To provide its functions, ChatGPT Date Cleaner may access the following categories of information.
+
+| Information | Purpose |
 |---|---|
-| Conversation titles | Display and identify conversations |
-| Conversation identifiers | Identify conversations for operations |
-| Creation timestamps | Determine eligibility by date |
-| Last modification timestamps | Protect recently updated conversations |
+| Conversation titles | Identify and display conversations |
+| Conversation identifiers | Identify conversations for processing |
+| Creation timestamps | Apply the retention-date filter |
+| Last modification timestamps | Protect conversations updated after the cutoff |
 | Archived status | Support archived conversation filtering |
-| Project identifiers | Identify conversations associated with Projects |
-| Selected retention date | Apply the user's date filter |
-| Conversation selections | Determine which conversations to process |
-| Interface language | Display the application in the chosen language |
+| Project association | Support Project conversation filtering |
+| Selected retention date | Determine conversation eligibility |
+| Conversation selections | Identify requested operations |
+| Interface language | Display the application in the selected language |
+| Session access token | Authenticate requests to ChatGPT |
 
-Conversation titles and identifiers may contain or reveal personal information.
+### Personal Information
 
-This information is processed within the active browser session.
+Conversation titles and identifiers may reveal personal, confidential, or professional information.
 
-### Conversation Content
+Users should therefore treat both the application interface and exported CSV files as potentially sensitive.
 
-The extension does not intentionally collect or export complete conversation messages.
+The extension does not require users to register a separate account with the project developer.
 
-However, immediately before attempting to remove a selected conversation, it retrieves that conversation's detailed record from ChatGPT to verify its timestamps.
+---
 
-**This detailed response may also contain message content.** Such content is not intentionally retained in persistent extension storage or included in the generated CSV.
+# 4. Access to Conversation Content
 
-## 3. Authentication and Account Access
+The extension primarily uses conversation metadata to identify and display candidates.
 
-ChatGPT Date Cleaner uses the user's existing authenticated ChatGPT browser session.
+During a scan, it requests available conversation lists and associated metadata.
 
-The extension may obtain a temporary authentication access token through ChatGPT's session interface to communicate with ChatGPT's internal endpoints.
+### Individual Conversation Verification
 
-This token is held in memory while the browser page remains active.
+Immediately before attempting to process a selected conversation, the extension requests the current detailed conversation record from ChatGPT.
 
-The extension does not intentionally save passwords, authentication tokens, or session cookies in Chrome's persistent extension storage.
+This additional request is used to verify:
 
-Authentication information is used solely to communicate with ChatGPT.
+- Creation timestamp.
+- Last modification timestamp.
+- Available Project association information.
 
-**Never share your account credentials, session tokens, or cookies with the project maintainer or other users.**
+The response returned by ChatGPT may also contain conversation message content.
 
-## 4. Locally Stored Information
+The extension processes the returned response in memory but does not intentionally extract message contents into the CSV export or save them in persistent extension storage.
 
-Version 1.2.0 uses `chrome.storage.local` to save the user's preferred interface language.
+### Important Limitation
 
-The stored language preference allows the application to display the previously selected language on subsequent launches.
+Because detailed conversation records are retrieved from ChatGPT, it would be inaccurate to claim that the extension never accesses message content.
 
-The extension does not intentionally store conversation titles, conversation histories, selected conversation lists, or authentication tokens in persistent extension storage.
+The extension is designed to use the information necessary for its eligibility checks rather than intentionally collecting complete conversation histories.
 
-The selected date, candidate list, and operation state are maintained in memory during the active page session.
+---
 
-Removing the extension clears its Chrome extension storage according to Chrome's storage behavior.
+# 5. Authentication and Session Handling
 
-## 5. Communication with External Services
+ChatGPT Date Cleaner operates through the user's existing authenticated ChatGPT browser session.
 
-ChatGPT Date Cleaner communicates with ChatGPT's service at:
+The user must already be signed in to ChatGPT.
+
+### Authentication Process
+
+The extension may request session information from ChatGPT through its current session interface.
+
+When available, it obtains a temporary access token.
+
+This token is used to authenticate requests made to ChatGPT's internal conversation-management endpoints.
+
+### Token Handling
+
+According to the current v1.2.1 implementation:
+
+- Authentication tokens are held in JavaScript memory.
+- Tokens are not intentionally written to persistent Chrome extension storage.
+- Passwords are not requested directly by the extension.
+- The extension does not intentionally send authentication tokens to developer-operated servers.
+
+### Important Security Notice
+
+Authentication tokens and session cookies are sensitive information.
+
+Users should never disclose them through GitHub Issues, screenshots, technical reports, or messages to third parties.
+
+The extension's access is dependent on the security and validity of the authenticated ChatGPT session.
+
+---
+
+# 6. Locally Stored Information
+
+ChatGPT Date Cleaner uses Chrome extension storage for a limited purpose.
+
+### Stored Preference
+
+Version 1.2.1 stores the selected interface language using:
+
+`chrome.storage.local`
+
+This preference allows the extension to remember the language selected by the user.
+
+### Information Not Intentionally Persisted
+
+The extension does not intentionally store the following in persistent extension storage:
+
+- Complete conversation contents.
+- Conversation titles.
+- Conversation candidate lists.
+- Authentication tokens.
+- ChatGPT passwords.
+- Selected retention dates.
+- Selected conversation identifiers.
+- Complete conversation histories.
+
+These values may be maintained temporarily in memory while the page session is active.
+
+### Changing or Removing Preferences
+
+Users can change their preferred language through the application interface.
+
+Removing the extension through Chrome normally removes its extension-specific local storage.
+
+---
+
+# 7. Communication with External Services
+
+ChatGPT Date Cleaner communicates with the ChatGPT service at:
 
 `https://chatgpt.com`
 
-These communications are required to:
+The extension uses this communication to:
 
-- Obtain current session authentication information.
-- Retrieve available conversation metadata.
-- Retrieve individual conversation details for verification.
-- Submit user-confirmed conversation visibility changes.
+1. Retrieve current session authentication information.
+2. Retrieve available conversation metadata.
+3. Retrieve individual conversation records for verification.
+4. Submit user-confirmed conversation visibility-change requests.
 
-### No Developer-Operated Data Collection Server
+### Undocumented Interfaces
 
-Version 1.2.0 does not include any feature that sends conversation data to a server operated by the extension developer.
+Version 1.2.1 uses undocumented ChatGPT interfaces.
 
-It also does not contain:
+These interfaces may change without prior notice.
 
-- Third-party analytics services.
-- Advertising networks.
-- Tracking pixels.
-- External telemetry services.
-- Third-party data collection endpoints.
+The extension developer does not control the interfaces or their server-side behavior.
 
-**Important:** ChatGPT itself may process and retain information according to OpenAI's own privacy policies.
+### No Developer Data Collection Endpoint
 
-This Privacy Policy describes the extension's behavior, not OpenAI's data processing practices.
+The current release does not include a feature that forwards conversation information to a separate server operated by the extension developer.
 
-## 6. CSV Exports
+It also does not contain third-party analytics or advertising network integrations.
 
-Users may generate and download a CSV file containing information about conversations identified during a scan.
+### External Links
 
-The CSV may include:
+The documentation and application may provide links to external websites.
 
-- Whether a conversation is selected.
-- Conversation title.
-- Creation date.
-- Last modification date.
-- Conversation URL.
-- Selected retention date.
+Opening an external website may involve separate data processing by that website and is subject to its own privacy practices.
 
-CSV generation occurs locally in the browser.
+---
 
-The extension does not intentionally upload generated CSV files to an external service.
+# 8. CSV Exports
 
-### User Responsibility
+ChatGPT Date Cleaner allows users to export conversation metadata to a local CSV file.
 
-Exported CSV files may contain sensitive information, particularly in conversation titles.
+### Information Included
 
-Users should store these files securely and avoid sharing them publicly.
+Depending on available metadata, the CSV may include:
 
-**CSV exports are not complete backups of conversation contents.**
+| Field | Description |
+|---|---|
+| Selected | Whether a conversation is selected |
+| Title | Conversation title |
+| Created | Creation date |
+| Updated | Last modification date |
+| URL | Link to the conversation |
+| Retention date | Date used for filtering |
 
-## 7. Conversation Removal Operations
+### Local Generation
 
-When a user confirms a removal operation, the extension sends a request to ChatGPT's internal service.
+The CSV is generated inside the browser using the available conversation metadata.
 
-Version 1.2.0 currently uses a conversation visibility-change request.
+The extension initiates a local browser download.
 
-The exact server-side effect of this undocumented operation has not been independently verified.
+It does not intentionally upload the exported CSV to a developer-operated service.
 
-Consequently, the extension cannot guarantee permanent deletion of conversation data from OpenAI's systems.
+### Privacy Risks
 
-For official account data management, deletion requests, or privacy rights, users should consult OpenAI's available privacy tools.
+Exported CSV files may contain sensitive information.
 
-The extension does not control OpenAI's storage policies, backups, retention periods, or account deletion procedures.
+Conversation titles may reveal:
 
-## 8. Data Retention
+- Personal details.
+- Professional activities.
+- Project names.
+- Confidential topics.
+- Other private information.
 
-### Information Stored by the Extension
+### Recommended Precautions
 
-The preferred interface language remains in Chrome's local extension storage until it is changed or the extension's storage is cleared.
+- Store exported files securely.
+- Avoid uploading them to public websites.
+- Do not attach unredacted exports to GitHub Issues.
+- Delete exports that are no longer needed.
+- Protect devices and storage locations containing sensitive information.
 
-Temporary conversation information and authentication data are maintained in memory during the active page session and are not intentionally persisted by the extension.
+**Important: The CSV is not a complete backup of conversation contents.**
 
-### Exported Files
+---
 
-CSV files downloaded by the user remain on the user's device until the user deletes them.
+# 9. Conversation Scanning
 
-The developer does not control the retention of downloaded files.
+The extension analyzes available conversation metadata to determine eligibility under the selected retention date.
 
-### Information Held by OpenAI
+The scan may include:
 
-Conversation data processed by ChatGPT is subject to OpenAI's own data retention and privacy policies.
+- Regular conversations.
+- Archived conversations, when enabled.
+- Recognized Project conversations, when enabled.
 
-The developer of ChatGPT Date Cleaner cannot independently erase information retained by OpenAI.
+### Date Processing
 
-## 9. Data Sharing
+The extension compares creation and modification timestamps with the selected retention date.
 
-Version 1.2.0 does not intentionally sell, rent, or disclose user conversation data to advertisers, data brokers, or analytics providers.
+Conversations are intended to qualify only when both timestamps fall before the selected cutoff.
 
-No developer-operated account registration system is required.
+The cutoff date is interpreted using the browser's local time zone.
 
-However, information continues to be exchanged with ChatGPT as part of normal extension functionality.
+### Missing Information
 
-Users should review OpenAI's Privacy Policy to understand how OpenAI processes information.
+Conversations without sufficient timestamp information are excluded.
 
-## 10. Permissions Requested
+### Privacy Considerations
 
-The Chrome extension requests the following permission:
+Scanning requires information to be retrieved from ChatGPT into the active browser session.
 
-**Storage**
+The extension does not intentionally retain scanned conversation lists in persistent storage.
 
-Used to save the selected interface language locally.
+---
+
+# 10. Conversation Processing and Removal
+
+When a user confirms a conversation-removal operation, the extension sends a request to ChatGPT.
+
+### Current Technical Behavior
+
+Version 1.2.1 uses an undocumented conversation visibility-change request.
+
+The request sets the conversation's visibility state through ChatGPT's internal service.
+
+### Permanent Data Erasure
+
+**The extension cannot independently guarantee permanent deletion of conversation data from OpenAI's systems.**
+
+A successful response from the service does not establish that the conversation has been permanently erased.
+
+### Official Deletion Tools
+
+Users who require official conversation deletion or personal-data erasure should use the relevant tools provided directly by OpenAI.
+
+Official information:
+
+[OpenAI — Deleting and Archiving Chats](https://help.openai.com/en/articles/8809935-deleting-and-archiving-chats-in-chatgpt)
+
+[OpenAI Privacy Portal](https://privacy.openai.com/)
+
+### No Recovery Function
+
+The extension does not provide a built-in conversation recovery or undo feature.
+
+Users should maintain a complete backup before attempting removal operations.
+
+---
+
+# 11. Data Retention
+
+Data retention differs depending on where information is held.
+
+### Extension Preferences
+
+The selected language remains in local Chrome extension storage until it is changed or the extension's storage is removed.
+
+### Temporary Session Data
+
+Conversation metadata, selected candidates, and authentication information are maintained temporarily in memory during the active browser page session.
+
+The extension does not intentionally save these values in its persistent storage.
+
+### CSV Files
+
+Downloaded CSV files remain on the user's device until the user deletes them or they are otherwise managed by the operating system or browser.
+
+The project developer does not control the retention of locally downloaded files.
+
+### ChatGPT Data
+
+Conversation data held by OpenAI is governed by OpenAI's applicable policies.
+
+The extension developer does not control OpenAI's internal storage, backups, or retention periods.
+
+---
+
+# 12. Data Sharing
+
+Version 1.2.1 does not intentionally:
+
+- Sell user information.
+- Transfer conversation data to data brokers.
+- Share conversation metadata with advertisers.
+- Upload conversation histories to developer-operated servers.
+- Send usage analytics to third-party tracking services.
+
+The extension communicates with ChatGPT to perform its requested functions.
+
+### OpenAI Data Processing
+
+OpenAI operates ChatGPT independently from this extension.
+
+The extension's Privacy Policy does not replace or modify OpenAI's privacy documentation.
+
+Users should review:
+
+[OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/)
+
+[OpenAI European Privacy Policy](https://openai.com/policies/eu-privacy-policy/)
+
+---
+
+# 13. Chrome Extension Permissions
+
+ChatGPT Date Cleaner v1.2.1 uses Chrome Manifest V3.
+
+### Requested Permission
+
+`storage`
+
+This permission is used to save the selected interface language.
 
 ### Website Access
 
-The extension runs on:
+The extension is configured to run on:
 
 `https://chatgpt.com/*`
 
-This access allows the application to provide its interface and interact with ChatGPT conversation management functions.
+This allows its interface to appear inside the ChatGPT webpage and interact with the existing session.
 
-The supplied v1.2.0 manifest does not request access to unrelated websites.
+### Scope
 
-## 11. Security Measures and Limitations
+The current manifest does not request content-script access to unrelated websites.
 
-The extension includes several safeguards intended to reduce the risk of unintended operations:
+The extension operates within the browser permission model provided by Chrome.
 
-- Explicit user confirmation before removal.
-- Mandatory acknowledgment of the deletion warning.
-- Date-based conversation filtering.
-- Conversation metadata verification before removal requests.
-- Exclusion of conversations with unverifiable timestamps.
-- Optional protection of recognized Project conversations.
-- Ability to stop processing between operations.
+---
 
-These safeguards cannot guarantee that every unintended operation will be prevented.
+# 14. Security Measures
 
-The extension depends on undocumented ChatGPT interfaces that may change without notice.
+ChatGPT Date Cleaner includes safeguards intended to reduce accidental conversation processing.
 
-No software can guarantee absolute security.
+These include:
 
-## 12. User Choices and Controls
+- User-selected retention dates.
+- Date-based candidate filtering.
+- Exclusion of conversations with missing timestamps.
+- Verification of current timestamps before removal requests.
+- Default exclusion of recognized Project conversations.
+- Backup acknowledgment.
+- Mandatory disclaimer acceptance.
+- Explicit typed confirmation.
+- A stop option during processing.
+
+### Important Limitations
+
+These safeguards do not guarantee complete protection against:
+
+- Software defects.
+- Incorrect metadata.
+- Changes to undocumented ChatGPT interfaces.
+- Unexpected server responses.
+- Human errors.
+- Interrupted operations.
+
+The extension should be treated as experimental software.
+
+---
+
+# 15. User Privacy Controls
+
+Users can control several aspects of the extension.
+
+### Available Choices
 
 Users may:
 
 - Choose or change the interface language.
-- Select a retention date.
+- Select the retention date.
 - Enable or disable archived conversation inclusion.
 - Choose whether to include recognized Project conversations.
-- Review and adjust conversation selections.
+- Review eligible conversations.
+- Adjust candidate selections.
 - Generate CSV exports.
 - Cancel confirmation dialogs.
-- Stop active processing.
-- Disable or uninstall the extension.
+- Stop processing between supported operations.
+- Disable the extension.
+- Remove the extension from Chrome.
 
-Uninstalling the extension does not restore conversations previously removed from ChatGPT's visible history.
+### Important Distinction
 
-## 13. Children and Minors
-
-ChatGPT Date Cleaner is intended for users who are permitted to use ChatGPT under the applicable service terms and local laws.
-
-The extension does not include dedicated age-verification or parental-control functionality.
-
-Parents, guardians, and administrators should consider the potential risks before allowing access to conversation-removal functionality.
-
-## 14. Third-Party Services
-
-The extension is designed to operate with ChatGPT, a service provided by OpenAI.
-
-OpenAI's data processing is governed by its applicable privacy documentation.
-
-For additional information, visit:
-
-- [[OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/)](https://openai.com/policies/privacy-policy/)
-- [[OpenAI European Privacy Policy](https://openai.com/policies/eu-privacy-policy/)](https://openai.com/policies/eu-privacy-policy/)
-- [[OpenAI Privacy Portal](https://privacy.openai.com/)](https://privacy.openai.com/)
-- [[ChatGPT Data Controls](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt)](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt)
-
-The extension developer does not control the content or operation of these external services.
-
-## 15. Privacy Rights and Requests
-
-Depending on applicable privacy legislation, individuals may have rights relating to their personal data.
-
-Requests concerning personal data held by OpenAI should be directed to OpenAI through its official privacy channels.
-
-Questions about how this extension operates may be directed to the project maintainer through the GitHub repository.
-
-**Do not include passwords, authentication tokens, conversation contents, or other sensitive information in public GitHub Issues.**
-
-The project maintainer should provide a suitable private contact method for sensitive privacy or security requests.
-
-## 16. Changes to This Privacy Policy
-
-This Privacy Policy may be revised as the extension develops.
-
-Changes may reflect:
-
-- New features.
-- Changes in browser permissions.
-- Changes in data processing.
-- Security improvements.
-- Updates to applicable legal requirements.
-
-Material changes should be documented in the project's GitHub repository and release history.
-
-Users are encouraged to review the applicable policy when installing a new release.
-
-## 17. Contact and Project Information
-
-**Project:** ChatGPT Date Cleaner
-
-**Version:** 1.2.0 Beta
-
-**Platform:** Google Chrome
-
-**Project website:** Official GitHub repository
-
-**Maintainer:** Repository owner
-
-**Privacy contact:** To be provided by the project maintainer before public release.
-
-General technical questions, feature requests, and bug reports may be submitted through GitHub Issues.
-
-Sensitive reports should be made through a private contact channel once one is provided.
-
-## 18. Legal Notice
-
-This document describes the technical data-handling behavior observed in ChatGPT Date Cleaner v1.2.0.
-
-It is not a certification of compliance with the GDPR or any other privacy legislation.
-
-Additional disclosures, contact details, or legal obligations may apply depending on the developer's role, location, distribution model, and data processing activities.
-
-The Privacy Policy should be reviewed whenever the extension's code or data-handling practices change.
+Removing the extension does not restore conversations previously affected by its operations.
 
 ---
 
-### Privacy by Design
+# 16. Children and Minors
 
-**No developer-operated data collection server. No advertising trackers. User-controlled operations.**
+ChatGPT Date Cleaner does not include an independent age-verification system.
 
-ChatGPT Date Cleaner is an independent, unofficial project.
+The extension is intended for use by individuals who are permitted to access ChatGPT under the applicable service terms and laws.
 
-[[← Safety & Disclaimer](https://chatgpt.com/c/Safety-and-Disclaimer)](Safety-and-Disclaimer) | [[Home](https://chatgpt.com/c/Home)](Home) | [[FAQ & Troubleshooting →](https://chatgpt.com/c/FAQ-and-Troubleshooting)](FAQ-and-Troubleshooting)
+Parents, guardians, and administrators should consider the risks associated with conversation-removal functionality.
+
+---
+
+# 17. Open-Source Transparency
+
+ChatGPT Date Cleaner is distributed through its public GitHub repository.
+
+The source code can be inspected by users and contributors.
+
+**Official Repository:**
+
+https://github.com/djpv10z-blip/Chat-GPT-date-cleaner
+
+### License
+
+The project is distributed under the MIT License.
+
+[View MIT License](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/blob/main/LICENSE)
+
+### Important
+
+Open-source availability does not guarantee that software is free of defects or security vulnerabilities.
+
+Users should obtain release files from the official repository and review relevant updates.
+
+---
+
+# 18. Privacy Rights
+
+Depending on applicable law, individuals may have rights relating to their personal information.
+
+Such rights may include, where applicable:
+
+- Access to personal information.
+- Correction of inaccurate information.
+- Erasure of personal information.
+- Restriction of certain processing activities.
+- Objection to certain processing activities.
+- Data portability.
+- Other rights provided by applicable legislation.
+
+### Data Held by OpenAI
+
+Requests concerning personal data held by OpenAI should be directed to OpenAI through its official privacy channels.
+
+[OpenAI Privacy Portal](https://privacy.openai.com/)
+
+### Questions About This Extension
+
+Questions about the extension's behavior may be directed to the project maintainer.
+
+The applicability of privacy-law obligations depends on the actual circumstances and roles of the parties involved.
+
+This document does not constitute a legal determination of GDPR compliance.
+
+---
+
+# 19. Contact and Privacy Reports
+
+**Project:** ChatGPT Date Cleaner
+
+**Current Version:** 1.2.1 Beta
+
+**Platform:** Google Chrome
+
+**License:** MIT
+
+**Maintainer:** Repository owner
+
+**Official GitHub Repository:**
+
+https://github.com/djpv10z-blip/Chat-GPT-date-cleaner
+
+### General Questions and Bug Reports
+
+For general, non-sensitive questions:
+
+[GitHub Issues](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/issues)
+
+### Sensitive Reports
+
+Do not submit sensitive personal information through public GitHub Issues.
+
+For sensitive privacy or security reports, use a private contact method provided by the project maintainer.
+
+**A dedicated private contact channel should be published before broader public distribution.**
+
+---
+
+# 20. Changes to This Privacy Policy
+
+This Privacy Policy may be updated to reflect:
+
+- New application features.
+- Changes to Chrome permissions.
+- Changes in authentication handling.
+- Changes to data processing.
+- Additional third-party services, if introduced.
+- Security improvements.
+- Applicable legal requirements.
+
+Material updates should be documented through GitHub releases or the project Changelog.
+
+Users are encouraged to review the latest policy when installing a new version.
+
+---
+
+# 21. Legal and Compliance Notice
+
+This Privacy Policy describes the intended technical data-handling behavior of ChatGPT Date Cleaner v1.2.1.
+
+It is not a certification of compliance with the GDPR or any other privacy legislation.
+
+The developer's applicable obligations depend on the software's distribution model, actual data processing, location, and relevant laws.
+
+Additional information or disclosures may be required in certain circumstances.
+
+Nothing in this document removes legal rights or liabilities that cannot lawfully be excluded.
+
+The project is independent and is not affiliated with OpenAI.
+
+---
+
+# 22. Official Documentation
+
+| Page | Description |
+|---|---|
+| [Home](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Home) | Project overview |
+| [Installation Guide](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Installation-Guide) | Installation and updates |
+| [User Guide](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/User-Guide) | Complete operating instructions |
+| [Safety & Disclaimer](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Safety-and-Disclaimer) | Safety and legal information |
+| [FAQ & Troubleshooting](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/FAQ-and-Troubleshooting) | Frequently asked questions |
+| [Changelog](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Changelog) | Version history |
+
+---
+
+# 23. Final Privacy Summary
+
+### ChatGPT Date Cleaner — v1.2.1 Beta
+
+**No developer-operated tracking service.**
+
+**No developer-operated conversation database.**
+
+**Local CSV generation.**
+
+**Local language preference storage.**
+
+**User-confirmed operations.**
+
+**Communication with ChatGPT through the existing browser session.**
+
+### Important Reminder
+
+Privacy and safety depend on responsible use, secure device settings, verified backups, and the continued compatibility of the extension with ChatGPT.
+
+The extension cannot guarantee absolute security or permanent data erasure.
+
+---
+
+**ChatGPT Date Cleaner — Version 1.2.1 Beta**
+
+**Platform:** Google Chrome — Manifest V3
+
+**Supported Languages:** 8
+
+**License:** MIT
+
+*Clean your history. Keep what matters.*
+
+*Independent open-source project. Not affiliated with OpenAI.*
+
+[← Safety & Disclaimer](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Safety-and-Disclaimer) | [Home](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Home) | [FAQ & Troubleshooting →](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/FAQ-and-Troubleshooting)
