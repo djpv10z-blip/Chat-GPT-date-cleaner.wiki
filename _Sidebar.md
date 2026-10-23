@@ -1,19 +1,47 @@
+
 ## 🧹 ChatGPT Date Cleaner
 
 **Official Documentation**
 
-### 📖 Navigation
-
-- 🏠 [[Home](https://chatgpt.com/c/Home)](Home)
-- 🚀 [[Installation Guide](https://chatgpt.com/c/Installation-Guide)](Installation-Guide)
-- 📘 [[User Guide](https://chatgpt.com/c/User-Guide)](User-Guide)
-- ⚠️ [[Safety & Disclaimer](https://chatgpt.com/c/Safety-and-Disclaimer)](Safety-and-Disclaimer)
-- 🔒 [[Privacy Policy](https://chatgpt.com/c/Privacy-Policy)](Privacy-Policy)
-- ❓ [[FAQ & Troubleshooting](https://chatgpt.com/c/FAQ-and-Troubleshooting)](FAQ-and-Troubleshooting)
-- 📝 [[Changelog](https://chatgpt.com/c/Changelog)](Changelog)
+**Version 1.2.1 — Beta**
 
 ---
 
-**Version:** 1.2.0 Beta
+### 📖 Documentation
 
-*Independent open-source project. Not affiliated with OpenAI.*
+- 🏠 [Home](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Home)
+- 🚀 [Installation Guide](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Installation-Guide)
+- 📘 [User Guide](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/User-Guide)
+- ⚠️ [Safety & Disclaimer](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Safety-and-Disclaimer)
+- 🔒 [Privacy Policy](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Privacy-Policy)
+- ❓ [FAQ & Troubleshooting](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/FAQ-and-Troubleshooting)
+- 📝 [Changelog](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/wiki/Changelog)
+
+---
+
+### 📦 Downloads
+
+- ⬇️ [Download Latest Version](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/releases/tag/v1.2.1)
+- 🏷️ [All Releases](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/releases)
+
+---
+
+### 🤝 Community
+
+- 💻 [Source Code](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner)
+- 🐛 [Report a Bug](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/issues)
+- 📜 [MIT License](https://github.com/djpv10z-blip/Chat-GPT-date-cleaner/blob/main/LICENSE)
+
+---
+
+**Platform:** Google Chrome
+
+**Manifest:** V3
+
+**Languages:** 8
+
+**License:** MIT
+
+*Clean your history. Keep what matters.*
+
+*Independent project. Not affiliated with OpenAI.*
